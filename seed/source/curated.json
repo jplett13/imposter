@@ -22,7 +22,6 @@
     "nikola vucevic": "Nikola Vučević",
     "jusuf nurkic": "Jusuf Nurkić",
     "jonas valanciunas": "Jonas Valančiūnas",
-    "luka doncic": "Luka Dončić",
     "dennis schroder": "Dennis Schröder",
     "cristiano felicio": "Cristiano Felício",
     "kevin knox": "Kevin Knox II",
@@ -147,28 +146,38 @@
     "Steve Nash": 2,
     "Dirk Nowitzki": 2,
     "Allen Iverson": 2,
-    "Joel Embiid": 2,
-    "Kawhi Leonard": 2,
-    "Jayson Tatum": 2,
-    "Jaylen Brown": 2,
-    "Donovan Mitchell": 2,
-    "Devin Booker": 2,
+    "Joel Embiid": 1,
+    "Kawhi Leonard": 1,
+    "Jayson Tatum": 1,
+    "Jaylen Brown": 1,
+    "Donovan Mitchell": 1,
+    "Devin Booker": 1,
     "Jalen Brunson": 2,
-    "Tyrese Maxey": 2,
-    "Cade Cunningham": 2,
-    "Anthony Davis": 2,
-    "Jimmy Butler": 2,
-    "Damian Lillard": 2,
-    "Kyrie Irving": 2,
-    "James Harden": 2,
-    "Paul George": 2,
+    "Tyrese Maxey": 1,
+    "Cade Cunningham": 1,
+    "Anthony Davis": 1,
+    "Jimmy Butler": 1,
+    "Damian Lillard": 1,
+    "Kyrie Irving": 1,
+    "James Harden": 1,
+    "Paul George": 1,
     "Rudy Gobert": 3,
     "Draymond Green": 3,
-    "Bam Adebayo": 3,
+    "Bam Adebayo": 1,
     "George Gervin": 3,
     "Dominique Wilkins": 3,
     "Bob McAdoo": 4,
-    "Artis Gilmore": 4
+    "Artis Gilmore": 4,
+    "Gary Payton II": 3,
+    "Ja Morant": 1,
+    "Trae Young": 1,
+    "Zion Williamson": 1,
+    "Paolo Banchero": 1,
+    "Chet Holmgren": 1,
+    "Karl-Anthony Towns": 1,
+    "LaMelo Ball": 1,
+    "De'Aaron Fox": 1,
+    "Tyrese Haliburton": 1
   },
   "hofers": [
     {
@@ -176,9 +185,15 @@
       "popularityTier": 1,
       "position": "SG",
       "era": "1990s",
-      "primaryTeams": ["CHI"],
-      "conferences": ["Eastern"],
-      "states": ["Illinois"],
+      "primaryTeams": [
+        "CHI"
+      ],
+      "conferences": [
+        "Eastern"
+      ],
+      "states": [
+        "Illinois"
+      ],
       "mvp": true,
       "champion": true,
       "scoringTitle": true,
@@ -189,7 +204,11 @@
         "forward": false,
         "big": false,
         "titles": 6,
-        "decades": ["1980s", "1990s", "2000s"]
+        "decades": [
+          "1980s",
+          "1990s",
+          "2000s"
+        ]
       }
     },
     {
@@ -197,9 +216,15 @@
       "popularityTier": 1,
       "position": "SG",
       "era": "2000s",
-      "primaryTeams": ["LAL"],
-      "conferences": ["Western"],
-      "states": ["California"],
+      "primaryTeams": [
+        "LAL"
+      ],
+      "conferences": [
+        "Western"
+      ],
+      "states": [
+        "California"
+      ],
       "mvp": true,
       "champion": true,
       "scoringTitle": true,
@@ -210,7 +235,11 @@
         "forward": false,
         "big": false,
         "titles": 5,
-        "decades": ["1990s", "2000s", "2010s"]
+        "decades": [
+          "1990s",
+          "2000s",
+          "2010s"
+        ]
       }
     },
     {
@@ -218,9 +247,19 @@
       "popularityTier": 1,
       "position": "C",
       "era": "2000s",
-      "primaryTeams": ["ORL", "LAL", "MIA"],
-      "conferences": ["Eastern", "Western"],
-      "states": ["Florida", "California"],
+      "primaryTeams": [
+        "ORL",
+        "LAL",
+        "MIA"
+      ],
+      "conferences": [
+        "Eastern",
+        "Western"
+      ],
+      "states": [
+        "Florida",
+        "California"
+      ],
       "mvp": true,
       "champion": true,
       "scoringTitle": true,
@@ -231,7 +270,11 @@
         "forward": false,
         "big": true,
         "titles": 4,
-        "decades": ["1990s", "2000s", "2010s"]
+        "decades": [
+          "1990s",
+          "2000s",
+          "2010s"
+        ]
       }
     },
     {
@@ -239,9 +282,15 @@
       "popularityTier": 1,
       "position": "PG",
       "era": "1980s",
-      "primaryTeams": ["LAL"],
-      "conferences": ["Western"],
-      "states": ["California"],
+      "primaryTeams": [
+        "LAL"
+      ],
+      "conferences": [
+        "Western"
+      ],
+      "states": [
+        "California"
+      ],
       "mvp": true,
       "champion": true,
       "scoringTitle": false,
@@ -252,7 +301,11 @@
         "forward": false,
         "big": false,
         "titles": 5,
-        "decades": ["1970s", "1980s", "1990s"]
+        "decades": [
+          "1970s",
+          "1980s",
+          "1990s"
+        ]
       }
     },
     {
@@ -260,9 +313,15 @@
       "popularityTier": 1,
       "position": "SF",
       "era": "1980s",
-      "primaryTeams": ["BOS"],
-      "conferences": ["Eastern"],
-      "states": ["Massachusetts"],
+      "primaryTeams": [
+        "BOS"
+      ],
+      "conferences": [
+        "Eastern"
+      ],
+      "states": [
+        "Massachusetts"
+      ],
       "mvp": true,
       "champion": true,
       "scoringTitle": false,
@@ -273,7 +332,11 @@
         "forward": true,
         "big": false,
         "titles": 3,
-        "decades": ["1970s", "1980s", "1990s"]
+        "decades": [
+          "1970s",
+          "1980s",
+          "1990s"
+        ]
       }
     },
     {
@@ -281,9 +344,18 @@
       "popularityTier": 1,
       "position": "C",
       "era": "1980s",
-      "primaryTeams": ["MIL", "LAL"],
-      "conferences": ["Eastern", "Western"],
-      "states": ["Wisconsin", "California"],
+      "primaryTeams": [
+        "MIL",
+        "LAL"
+      ],
+      "conferences": [
+        "Eastern",
+        "Western"
+      ],
+      "states": [
+        "Wisconsin",
+        "California"
+      ],
       "mvp": true,
       "champion": true,
       "scoringTitle": true,
@@ -294,7 +366,12 @@
         "forward": false,
         "big": true,
         "titles": 6,
-        "decades": ["1960s", "1970s", "1980s", "1990s"]
+        "decades": [
+          "1960s",
+          "1970s",
+          "1980s",
+          "1990s"
+        ]
       }
     },
     {
@@ -302,9 +379,18 @@
       "popularityTier": 1,
       "position": "C",
       "era": "1960s",
-      "primaryTeams": ["PHI", "LAL"],
-      "conferences": ["Eastern", "Western"],
-      "states": ["Pennsylvania", "California"],
+      "primaryTeams": [
+        "PHI",
+        "LAL"
+      ],
+      "conferences": [
+        "Eastern",
+        "Western"
+      ],
+      "states": [
+        "Pennsylvania",
+        "California"
+      ],
       "mvp": true,
       "champion": true,
       "scoringTitle": true,
@@ -315,7 +401,11 @@
         "forward": false,
         "big": true,
         "titles": 2,
-        "decades": ["1950s", "1960s", "1970s"]
+        "decades": [
+          "1950s",
+          "1960s",
+          "1970s"
+        ]
       }
     },
     {
@@ -323,9 +413,15 @@
       "popularityTier": 1,
       "position": "C",
       "era": "1960s",
-      "primaryTeams": ["BOS"],
-      "conferences": ["Eastern"],
-      "states": ["Massachusetts"],
+      "primaryTeams": [
+        "BOS"
+      ],
+      "conferences": [
+        "Eastern"
+      ],
+      "states": [
+        "Massachusetts"
+      ],
       "mvp": true,
       "champion": true,
       "scoringTitle": false,
@@ -336,7 +432,10 @@
         "forward": false,
         "big": true,
         "titles": 11,
-        "decades": ["1950s", "1960s"]
+        "decades": [
+          "1950s",
+          "1960s"
+        ]
       }
     },
     {
@@ -344,9 +443,15 @@
       "popularityTier": 2,
       "position": "PF",
       "era": "2000s",
-      "primaryTeams": ["SAS"],
-      "conferences": ["Western"],
-      "states": ["Texas"],
+      "primaryTeams": [
+        "SAS"
+      ],
+      "conferences": [
+        "Western"
+      ],
+      "states": [
+        "Texas"
+      ],
       "mvp": true,
       "champion": true,
       "scoringTitle": false,
@@ -357,7 +462,11 @@
         "forward": true,
         "big": true,
         "titles": 5,
-        "decades": ["1990s", "2000s", "2010s"]
+        "decades": [
+          "1990s",
+          "2000s",
+          "2010s"
+        ]
       }
     },
     {
@@ -365,9 +474,15 @@
       "popularityTier": 2,
       "position": "C",
       "era": "1990s",
-      "primaryTeams": ["HOU"],
-      "conferences": ["Western"],
-      "states": ["Texas"],
+      "primaryTeams": [
+        "HOU"
+      ],
+      "conferences": [
+        "Western"
+      ],
+      "states": [
+        "Texas"
+      ],
       "mvp": true,
       "champion": true,
       "scoringTitle": false,
@@ -378,7 +493,11 @@
         "forward": false,
         "big": true,
         "titles": 2,
-        "decades": ["1980s", "1990s", "2000s"]
+        "decades": [
+          "1980s",
+          "1990s",
+          "2000s"
+        ]
       }
     },
     {
@@ -386,9 +505,18 @@
       "popularityTier": 2,
       "position": "PF",
       "era": "2000s",
-      "primaryTeams": ["MIN", "BOS"],
-      "conferences": ["Western", "Eastern"],
-      "states": ["Minnesota", "Massachusetts"],
+      "primaryTeams": [
+        "MIN",
+        "BOS"
+      ],
+      "conferences": [
+        "Western",
+        "Eastern"
+      ],
+      "states": [
+        "Minnesota",
+        "Massachusetts"
+      ],
       "mvp": true,
       "champion": true,
       "scoringTitle": false,
@@ -399,7 +527,11 @@
         "forward": true,
         "big": true,
         "titles": 1,
-        "decades": ["1990s", "2000s", "2010s"]
+        "decades": [
+          "1990s",
+          "2000s",
+          "2010s"
+        ]
       }
     },
     {
@@ -407,9 +539,18 @@
       "popularityTier": 2,
       "position": "PF",
       "era": "1990s",
-      "primaryTeams": ["PHI", "PHO"],
-      "conferences": ["Eastern", "Western"],
-      "states": ["Pennsylvania", "Arizona"],
+      "primaryTeams": [
+        "PHI",
+        "PHO"
+      ],
+      "conferences": [
+        "Eastern",
+        "Western"
+      ],
+      "states": [
+        "Pennsylvania",
+        "Arizona"
+      ],
       "mvp": true,
       "champion": false,
       "scoringTitle": false,
@@ -420,7 +561,11 @@
         "forward": true,
         "big": true,
         "titles": 0,
-        "decades": ["1980s", "1990s", "2000s"]
+        "decades": [
+          "1980s",
+          "1990s",
+          "2000s"
+        ]
       }
     },
     {
@@ -428,9 +573,15 @@
       "popularityTier": 2,
       "position": "SG",
       "era": "2000s",
-      "primaryTeams": ["MIA"],
-      "conferences": ["Eastern"],
-      "states": ["Florida"],
+      "primaryTeams": [
+        "MIA"
+      ],
+      "conferences": [
+        "Eastern"
+      ],
+      "states": [
+        "Florida"
+      ],
       "mvp": false,
       "champion": true,
       "scoringTitle": true,
@@ -441,7 +592,10 @@
         "forward": false,
         "big": false,
         "titles": 3,
-        "decades": ["2000s", "2010s"]
+        "decades": [
+          "2000s",
+          "2010s"
+        ]
       }
     },
     {
@@ -449,9 +603,17 @@
       "popularityTier": 2,
       "position": "PG",
       "era": "2000s",
-      "primaryTeams": ["DAL", "PHO"],
-      "conferences": ["Western"],
-      "states": ["Texas", "Arizona"],
+      "primaryTeams": [
+        "DAL",
+        "PHO"
+      ],
+      "conferences": [
+        "Western"
+      ],
+      "states": [
+        "Texas",
+        "Arizona"
+      ],
       "mvp": true,
       "champion": false,
       "scoringTitle": false,
@@ -462,7 +624,11 @@
         "forward": false,
         "big": false,
         "titles": 0,
-        "decades": ["1990s", "2000s", "2010s"]
+        "decades": [
+          "1990s",
+          "2000s",
+          "2010s"
+        ]
       }
     },
     {
@@ -470,9 +636,15 @@
       "popularityTier": 2,
       "position": "PF",
       "era": "2000s",
-      "primaryTeams": ["DAL"],
-      "conferences": ["Western"],
-      "states": ["Texas"],
+      "primaryTeams": [
+        "DAL"
+      ],
+      "conferences": [
+        "Western"
+      ],
+      "states": [
+        "Texas"
+      ],
       "mvp": true,
       "champion": true,
       "scoringTitle": false,
@@ -483,7 +655,11 @@
         "forward": true,
         "big": true,
         "titles": 1,
-        "decades": ["1990s", "2000s", "2010s"]
+        "decades": [
+          "1990s",
+          "2000s",
+          "2010s"
+        ]
       }
     },
     {
@@ -491,9 +667,15 @@
       "popularityTier": 2,
       "position": "PG",
       "era": "2000s",
-      "primaryTeams": ["PHI"],
-      "conferences": ["Eastern"],
-      "states": ["Pennsylvania"],
+      "primaryTeams": [
+        "PHI"
+      ],
+      "conferences": [
+        "Eastern"
+      ],
+      "states": [
+        "Pennsylvania"
+      ],
       "mvp": true,
       "champion": false,
       "scoringTitle": true,
@@ -504,7 +686,11 @@
         "forward": false,
         "big": false,
         "titles": 0,
-        "decades": ["1990s", "2000s", "2010s"]
+        "decades": [
+          "1990s",
+          "2000s",
+          "2010s"
+        ]
       }
     },
     {
@@ -512,9 +698,15 @@
       "popularityTier": 3,
       "position": "SF",
       "era": "1980s",
-      "primaryTeams": ["ATL"],
-      "conferences": ["Eastern"],
-      "states": ["Georgia"],
+      "primaryTeams": [
+        "ATL"
+      ],
+      "conferences": [
+        "Eastern"
+      ],
+      "states": [
+        "Georgia"
+      ],
       "mvp": false,
       "champion": false,
       "scoringTitle": true,
@@ -525,7 +717,10 @@
         "forward": true,
         "big": false,
         "titles": 0,
-        "decades": ["1980s", "1990s"]
+        "decades": [
+          "1980s",
+          "1990s"
+        ]
       }
     },
     {
@@ -533,9 +728,15 @@
       "popularityTier": 3,
       "position": "SG",
       "era": "1970s",
-      "primaryTeams": ["SAS"],
-      "conferences": ["Western"],
-      "states": ["Texas"],
+      "primaryTeams": [
+        "SAS"
+      ],
+      "conferences": [
+        "Western"
+      ],
+      "states": [
+        "Texas"
+      ],
       "mvp": false,
       "champion": false,
       "scoringTitle": true,
@@ -546,7 +747,10 @@
         "forward": false,
         "big": false,
         "titles": 0,
-        "decades": ["1970s", "1980s"]
+        "decades": [
+          "1970s",
+          "1980s"
+        ]
       }
     },
     {
@@ -554,9 +758,18 @@
       "popularityTier": 4,
       "position": "C",
       "era": "1970s",
-      "primaryTeams": ["BUF", "LAL"],
-      "conferences": ["Eastern", "Western"],
-      "states": ["New York", "California"],
+      "primaryTeams": [
+        "BUF",
+        "LAL"
+      ],
+      "conferences": [
+        "Eastern",
+        "Western"
+      ],
+      "states": [
+        "New York",
+        "California"
+      ],
       "mvp": true,
       "champion": true,
       "scoringTitle": true,
@@ -567,7 +780,10 @@
         "forward": true,
         "big": true,
         "titles": 2,
-        "decades": ["1970s", "1980s"]
+        "decades": [
+          "1970s",
+          "1980s"
+        ]
       }
     },
     {
@@ -575,9 +791,18 @@
       "popularityTier": 4,
       "position": "C",
       "era": "1970s",
-      "primaryTeams": ["CHI", "SAS"],
-      "conferences": ["Eastern", "Western"],
-      "states": ["Illinois", "Texas"],
+      "primaryTeams": [
+        "CHI",
+        "SAS"
+      ],
+      "conferences": [
+        "Eastern",
+        "Western"
+      ],
+      "states": [
+        "Illinois",
+        "Texas"
+      ],
       "mvp": false,
       "champion": false,
       "scoringTitle": false,
@@ -588,7 +813,10 @@
         "forward": false,
         "big": true,
         "titles": 0,
-        "decades": ["1970s", "1980s"]
+        "decades": [
+          "1970s",
+          "1980s"
+        ]
       }
     }
   ]

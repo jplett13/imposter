@@ -107,9 +107,10 @@ function pickUniform<T>(items: T[]): T {
 
 /**
  * Server-side selection: resolve "random" settings, pick an NBA player from
- * the category/obscurity pool (with repeat avoidance + tier widening), pick a
- * clue at the resolved difficulty (nearest fallback, prefer easier), and pick
- * the imposter uniformly among room players.
+ * the category + cumulative obscurity pool (harder = broader, still includes
+ * stars; with player + clue repeat avoidance), pick a clue at the resolved
+ * difficulty (nearest fallback, prefer easier), and pick the imposter
+ * uniformly among room players.
  */
 export async function createRound(
   ctx: MutationCtx,
@@ -141,29 +142,35 @@ export async function createRound(
     .withIndex("by_room", (q) => q.eq("roomId", room._id))
     .collect();
   const usedPlayerIds = new Set(previousGames.map((g) => g.nbaPlayerId));
+  const usedClueIds = new Set(previousGames.map((g) => g.clueId));
 
-  // 3. Widen tiers outward from the resolved obscurity until candidates exist,
-  //    applying repeat avoidance at each step (reset rather than fail).
-  const targetTier = OBSCURITY_TIER[resolvedObscurity];
+  // 3. Cumulative obscurity pools: harder difficulties expand the pool while
+  //    still including every easier (more popular) player.
+  //    easy <=1, medium <=2, hard <=3, impossible <=4.
+  //    Never repeat a player in this room until every eligible player (widening
+  //    tiers if needed) has been used at least once; only then allow repeats.
+  const startTier = OBSCURITY_TIER[resolvedObscurity];
   let pool: Doc<"nbaPlayers">[] = [];
-  for (let distance = 0; distance <= 3 && pool.length === 0; distance++) {
-    const tiers = new Set(
-      [targetTier - distance, targetTier + distance].filter(
-        (t) => t >= 1 && t <= 4,
-      ),
-    );
-    const atTiers = inCategories.filter((p) => tiers.has(p.popularityTier));
+  for (let maxTier = startTier; maxTier <= 4; maxTier++) {
+    const atTiers = inCategories.filter((p) => p.popularityTier <= maxTier);
     if (atTiers.length === 0) continue;
     const fresh = atTiers.filter((p) => !usedPlayerIds.has(p._id));
-    pool = fresh.length > 0 ? fresh : atTiers;
+    if (fresh.length > 0) {
+      pool = fresh;
+      break;
+    }
+    if (maxTier === 4) {
+      // Entire category pool exhausted — only now allow repeats.
+      pool = atTiers;
+    }
   }
   if (pool.length === 0) {
-    // Unreachable while categories are validated against seeded content.
     throw new ConvexError("No players available for these settings.");
   }
   const nbaPlayer = pickUniform(pool);
 
   // Clue at resolved difficulty, else nearest difficulty preferring easier.
+  // Prefer unused clues in this room so the same line does not keep repeating.
   const targetIndex = LEVELS.indexOf(resolvedDifficulty);
   const difficultyOrder = [...LEVELS].sort(
     (a, b) =>
@@ -180,10 +187,10 @@ export async function createRound(
       )
       .collect();
     const approved = clues.filter((c) => c.status === "approved");
-    if (approved.length > 0) {
-      clue = pickUniform(approved);
-      break;
-    }
+    if (approved.length === 0) continue;
+    const unused = approved.filter((c) => !usedClueIds.has(c._id));
+    clue = pickUniform(unused.length > 0 ? unused : approved);
+    break;
   }
   if (!clue) {
     throw new ConvexError("No clues available for these settings.");

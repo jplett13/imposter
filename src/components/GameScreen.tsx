@@ -30,6 +30,7 @@ export function GameScreen({
 }) {
   const newRound = useMutation(api.games.newRound);
   const backToLobby = useMutation(api.games.backToLobby);
+  const leaveRoom = useMutation(api.rooms.leaveRoom);
 
   return (
     <div
@@ -245,42 +246,56 @@ export function GameScreen({
         )}
       </div>
 
-      {isHost && (
-        <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-          <button
-            onClick={() =>
-              newRound({ sessionId, roomId }).catch((err) =>
-                showError(errorMessage(err)),
-              )
-            }
-            className="btn-primary"
-            style={{
-              borderRadius: 14,
-              padding: 17,
-              fontSize: 17,
-              fontWeight: 700,
-            }}
-          >
-            New round
-          </button>
-          <button
-            onClick={() =>
-              backToLobby({ sessionId, roomId }).catch((err) =>
-                showError(errorMessage(err)),
-              )
-            }
-            className="btn-outline-muted"
-            style={{
-              borderRadius: 14,
-              padding: 14,
-              fontSize: 15,
-              fontWeight: 700,
-            }}
-          >
-            Back to lobby
-          </button>
-        </div>
-      )}
+      <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+        {isHost && (
+          <>
+            <button
+              onClick={() =>
+                newRound({ sessionId, roomId }).catch((err) =>
+                  showError(errorMessage(err)),
+                )
+              }
+              className="btn-primary"
+              style={{
+                borderRadius: 14,
+                padding: 17,
+                fontSize: 17,
+                fontWeight: 700,
+              }}
+            >
+              New round
+            </button>
+            <button
+              onClick={() =>
+                backToLobby({ sessionId, roomId }).catch((err) =>
+                  showError(errorMessage(err)),
+                )
+              }
+              className="btn-outline-muted"
+              style={{
+                borderRadius: 14,
+                padding: 14,
+                fontSize: 15,
+                fontWeight: 700,
+              }}
+            >
+              Back to lobby
+            </button>
+          </>
+        )}
+        <button
+          onClick={() => leaveRoom({ sessionId, roomId }).catch(() => {})}
+          className="btn-ghost"
+          style={{
+            borderRadius: 14,
+            padding: 14,
+            fontSize: 15,
+            fontWeight: 600,
+          }}
+        >
+          Leave lobby
+        </button>
+      </div>
     </div>
   );
 }

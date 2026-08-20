@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-07-20T02:29:55.846Z",
-  "playerCount": 217,
+  "generatedAt": "2026-08-20T01:30:34.777Z",
+  "playerCount": 220,
   "players": [
     {
       "name": "A.J. Green",
@@ -493,7 +493,7 @@
         "allstars",
         "defense"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "'The Brow' — the unibrowed big man Dallas landed in the stunning Luka Dončić trade",
@@ -718,7 +718,7 @@
         "allstars",
         "defense"
       ],
-      "popularityTier": 3,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "A switchable Miami center called 'Bam,' an All-Defense anchor now paired with Giannis",
@@ -1239,7 +1239,7 @@
         "ppg10",
         "allstars"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "The No. 1 pick in 2021, a big Pistons point guard who led Detroit's turnaround to an All-NBA nod",
@@ -1463,7 +1463,7 @@
         "allstars",
         "defense"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "A rail-thin Gonzaga 'unicorn' who blocks shots and shoots threes for the champion Thunder",
@@ -1756,6 +1756,44 @@
       }
     },
     {
+      "name": "Damian Lillard",
+      "tags": [
+        "ppg10",
+        "allstars"
+      ],
+      "popularityTier": 1,
+      "clues": {
+        "easy": [
+          "'Dame Time' — a logo-range Oakland native and nine-time All-Star, back in Portland red and black after a Milwaukee stint and Achilles recovery",
+          "A Northwest Division point guard famous for series-clinching threes and a third career Three-Point Contest title won while injured",
+          "Weber State's greatest export, a Blazers franchise icon who returned home after the Bucks waived him following an Achilles tear",
+          "A deadeye scoring point guard nicknamed Dame D.O.L.L.A., preparing for a comeback season in Portland alongside Ja Morant",
+          "A Western Conference lead guard whose deep range and late-game heroics defined a generation of Blazers basketball"
+        ],
+        "medium": [
+          "A nine-time All-Star point guard back with the Trail Blazers",
+          "A Northwest Division scoring guard recovering from Achilles surgery",
+          "An Oakland product and Weber State legend now in Portland again",
+          "A former Bucks star whose logo threes are still must-see",
+          "A high-volume scoring point guard out West with multiple All-Star nods"
+        ],
+        "hard": [
+          "A scoring point guard in the Western Conference",
+          "A Northwest Division lead guard",
+          "A former All-Star recovering from a major leg injury",
+          "A deep-shooting franchise guard who changed teams",
+          "A high-usage point guard out West"
+        ],
+        "impossible": [
+          "A guard in the Western Conference",
+          "A former All-Star",
+          "A scoring point guard",
+          "A Northwest Division backcourt player",
+          "A veteran lead guard out West"
+        ]
+      }
+    },
+    {
       "name": "Darius Garland",
       "tags": [
         "allstars"
@@ -1798,7 +1836,7 @@
         "ppg10",
         "allstars"
       ],
-      "popularityTier": 3,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "The lightning-fast 'Swipa' out of Kentucky, now running point next to Wembanyama in San Antonio",
@@ -2211,7 +2249,7 @@
         "ppg10",
         "allstars"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "'Book' — a Kentucky-bred Suns scorer who once dropped 70 in a game, purple and orange all the way",
@@ -2472,7 +2510,7 @@
         "ppg10",
         "allstars"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "'Spida' — a Louisville-bred Cavaliers scorer and All-NBA guard in wine and gold",
@@ -2810,7 +2848,7 @@
         "allstars",
         "defense"
       ],
-      "popularityTier": 1,
+      "popularityTier": 3,
       "clues": {
         "easy": [
           "A defensive guard called 'The Mitten,' son of a Hall of Famer, a champion for the Warriors",
@@ -3255,7 +3293,7 @@
       "tags": [
         "allstars"
       ],
-      "popularityTier": 3,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "An electric, high-flying point guard out of Murray State, traded from Memphis to Portland this summer",
@@ -3670,7 +3708,7 @@
         "ppg10",
         "allstars"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "'The Beard' — a former MVP and step-back specialist who signed with Cleveland this summer",
@@ -3821,7 +3859,7 @@
         "ppg10",
         "allstars"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "A 2024 Finals MVP and Cal product, shockingly traded from Boston to Philadelphia this summer",
@@ -3932,7 +3970,7 @@
       "tags": [
         "allstars"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "A Duke-bred Celtics superstar and 2024 champion, a perennial All-NBA scoring forward in green",
@@ -4044,7 +4082,7 @@
         "allstars",
         "defense"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "'Playoff Jimmy' — a gritty two-way star and coffee entrepreneur who joined the Warriors in a midseason blockbuster",
@@ -4119,7 +4157,7 @@
         "allstars",
         "defense"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "'The Process' — a Cameroonian former MVP and scoring champ anchoring the 76ers when healthy",
@@ -4456,7 +4494,7 @@
         "ppg10",
         "allstars"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "A Dominican stretch-five nicknamed 'KAT,' a Kentucky product and elite shooting big for the Knicks",
@@ -4495,7 +4533,7 @@
         "allstars",
         "defense"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "'The Klaw' — a two-time Finals MVP with enormous hands and a load-management reputation, still a Clipper",
@@ -5124,12 +5162,50 @@
       }
     },
     {
+      "name": "Kyrie Irving",
+      "tags": [
+        "ppg10",
+        "allstars"
+      ],
+      "popularityTier": 1,
+      "clues": {
+        "easy": [
+          "A handle wizard and nine-time All-Star, a 2016 champion with Cleveland, now healthy again in Dallas blue and white after an ACL year off",
+          "A Southwest Division scoring guard out of Duke, famous for ankle-breaking crossovers and the Finals-winning three in Game 7",
+          "An Australian-born, New Jersey-raised maestro whose isolation artistry returns to the Mavericks for 2026-27",
+          "A lefty bucket-getter who won a title with LeBron, bounced through Boston and Brooklyn, and is pairing with Cooper Flagg in Dallas",
+          "A Western Conference guard whose tight dribble package and clutch shot-making make him one of the purest scorers alive"
+        ],
+        "medium": [
+          "A nine-time All-Star scoring guard on the Mavericks",
+          "A Southwest Division lead guard returning from ACL surgery",
+          "A Duke product and 2016 champion now in Dallas",
+          "A lefty isolation scorer out West with elite handles",
+          "A former Cavaliers, Celtics, and Nets star on the Mavericks"
+        ],
+        "hard": [
+          "A scoring guard in the Western Conference",
+          "A Southwest Division lead guard",
+          "A former All-Star recovering from knee surgery",
+          "A lefty ball-handler with championship pedigree",
+          "A high-skill isolation scorer out West"
+        ],
+        "impossible": [
+          "A guard in the Western Conference",
+          "A former All-Star",
+          "A scoring point guard",
+          "A Southwest Division backcourt player",
+          "A veteran scorer out West"
+        ]
+      }
+    },
+    {
       "name": "LaMelo Ball",
       "tags": [
         "ppg10",
         "allstars"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "A flashy, deep-shooting point guard and former Rookie of the Year, traded from Charlotte to Minnesota this summer",
@@ -6472,7 +6548,7 @@
         "ppg10",
         "allstars"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "A big scoring forward and former Rookie of the Year out of Duke, the No. 1 pick leading the Magic",
@@ -6548,7 +6624,7 @@
         "allstars",
         "defense"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "'PG-13' — a nine-time All-Star two-way wing traded from Philadelphia to Boston for Jaylen Brown",
@@ -7592,7 +7668,7 @@
       "tags": [
         "allstars"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "'Ice Trae' — a deep-shooting, assist-machine point guard out of Oklahoma, now leading the Wizards",
@@ -7773,12 +7849,50 @@
       }
     },
     {
+      "name": "Tyrese Haliburton",
+      "tags": [
+        "ppg10",
+        "allstars"
+      ],
+      "popularityTier": 1,
+      "clues": {
+        "easy": [
+          "A long, laser-passing Pacers point guard out of Iowa State, returning after tearing his Achilles in Game 7 of the 2025 Finals",
+          "A navy-and-gold Central Division floor general famous for full-court dimes and a near-championship run in Indiana",
+          "An All-Star playmaker whose no-look vision led the Pacers to the Finals before a devastating Achilles injury against OKC",
+          "A leap-year birthday point guard, recently married, rehabbing back into Indiana's starting lineup for 2026-27",
+          "An Eastern Conference lead guard whose pace, spacing, and elite assist totals made Indiana a Finals threat"
+        ],
+        "medium": [
+          "An All-Star point guard returning to the Pacers after Achilles surgery",
+          "A Central Division floor general out of Iowa State",
+          "A high-assist lead guard who reached the NBA Finals",
+          "A navy-and-gold playmaker recovering from a major leg injury",
+          "An Eastern Conference pass-first star on Indiana"
+        ],
+        "hard": [
+          "A playmaking point guard in the Eastern Conference",
+          "A Central Division lead guard",
+          "A former All-Star recovering from Achilles surgery",
+          "A high-assist floor general out East",
+          "A young franchise guard who reached the Finals"
+        ],
+        "impossible": [
+          "A guard in the Eastern Conference",
+          "A former All-Star",
+          "A scoring and passing point guard",
+          "A Central Division backcourt player",
+          "A lead guard out East"
+        ]
+      }
+    },
+    {
       "name": "Tyrese Maxey",
       "tags": [
         "ppg10",
         "allstars"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "A lightning-quick Kentucky guard with a megawatt smile, an All-Star scorer leading the 76ers",
@@ -8077,7 +8191,7 @@
         "ppg10",
         "allstars"
       ],
-      "popularityTier": 2,
+      "popularityTier": 1,
       "clues": {
         "easy": [
           "An explosively powerful Duke-bred forward, a former No. 1 pick whose highlights and injuries both make headlines, for the Pelicans",

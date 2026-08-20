@@ -28,7 +28,8 @@ export const SETTING_LEVELS = [
 
 export type SettingLevel = (typeof SETTING_LEVELS)[number]["id"];
 
-// Obscurity level -> nbaPlayers.popularityTier
+// Obscurity level -> max nbaPlayers.popularityTier included (cumulative).
+// easy: only tier 1; medium: tiers 1-2; hard: 1-3; impossible: 1-4.
 export const OBSCURITY_TIER: Record<Level, 1 | 2 | 3 | 4> = {
   easy: 1,
   medium: 2,

@@ -107,9 +107,10 @@ function pickUniform<T>(items: T[]): T {
 
 /**
  * Server-side selection: resolve "random" settings, pick an NBA player from
- * the category/obscurity pool (with repeat avoidance + tier widening), pick a
- * clue at the resolved difficulty (nearest fallback, prefer easier), and pick
- * the imposter uniformly among room players.
+ * the category + cumulative obscurity pool (harder = broader, still includes
+ * stars; with player + clue repeat avoidance), pick a clue at the resolved
+ * difficulty (nearest fallback, prefer easier), and pick the imposter
+ * uniformly among room players.
  */
 export async function createRound(
   ctx: MutationCtx,
@@ -141,29 +142,22 @@ export async function createRound(
     .withIndex("by_room", (q) => q.eq("roomId", room._id))
     .collect();
   const usedPlayerIds = new Set(previousGames.map((g) => g.nbaPlayerId));
+  const usedClueIds = new Set(previousGames.map((g) => g.clueId));
 
-  // 3. Widen tiers outward from the resolved obscurity until candidates exist,
-  //    applying repeat avoidance at each step (reset rather than fail).
-  const targetTier = OBSCURITY_TIER[resolvedObscurity];
-  let pool: Doc<"nbaPlayers">[] = [];
-  for (let distance = 0; distance <= 3 && pool.length === 0; distance++) {
-    const tiers = new Set(
-      [targetTier - distance, targetTier + distance].filter(
-        (t) => t >= 1 && t <= 4,
-      ),
-    );
-    const atTiers = inCategories.filter((p) => tiers.has(p.popularityTier));
-    if (atTiers.length === 0) continue;
-    const fresh = atTiers.filter((p) => !usedPlayerIds.has(p._id));
-    pool = fresh.length > 0 ? fresh : atTiers;
-  }
-  if (pool.length === 0) {
-    // Unreachable while categories are validated against seeded content.
+  // 3. Cumulative obscurity pools: harder difficulties expand the pool while
+  //    still including every easier (more popular) player.
+  //    easy <=1, medium <=2, hard <=3, impossible <=4.
+  const maxTier = OBSCURITY_TIER[resolvedObscurity];
+  const atTiers = inCategories.filter((p) => p.popularityTier <= maxTier);
+  if (atTiers.length === 0) {
     throw new ConvexError("No players available for these settings.");
   }
+  const freshPlayers = atTiers.filter((p) => !usedPlayerIds.has(p._id));
+  const pool = freshPlayers.length > 0 ? freshPlayers : atTiers;
   const nbaPlayer = pickUniform(pool);
 
   // Clue at resolved difficulty, else nearest difficulty preferring easier.
+  // Prefer unused clues in this room so the same line does not keep repeating.
   const targetIndex = LEVELS.indexOf(resolvedDifficulty);
   const difficultyOrder = [...LEVELS].sort(
     (a, b) =>
@@ -180,10 +174,10 @@ export async function createRound(
       )
       .collect();
     const approved = clues.filter((c) => c.status === "approved");
-    if (approved.length > 0) {
-      clue = pickUniform(approved);
-      break;
-    }
+    if (approved.length === 0) continue;
+    const unused = approved.filter((c) => !usedClueIds.has(c._id));
+    clue = pickUniform(unused.length > 0 ? unused : approved);
+    break;
   }
   if (!clue) {
     throw new ConvexError("No clues available for these settings.");

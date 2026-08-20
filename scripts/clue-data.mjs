@@ -11,6 +11,15 @@
  *   medium     ~15 candidates — a couple of traits, nothing too obvious
  *   hard       ~25 candidates — one looser attribute, fairly vague
  *   impossible ~50+ candidates — a single broad attribute
+ *
+ * Creativity guidelines (player feedback, 2026):
+ * - Prefer variety: signature moments, social media / viral clips, personality,
+ *   famous relationships, playing-style quirks — not only team + position + stats.
+ * - Team / conference clues must reflect the player's 2026-27 team when known
+ *   (ESPN transactions; else Basketball-Reference 2025-26). If referencing a
+ *   past team, the clue must clearly mark it as past.
+ * - Avoid recycling the exact same clue line across sessions; authors should
+ *   keep multiple distinct angles per difficulty.
  */
 export const CLUES = {
   "A.J. Green": {
@@ -6523,4 +6532,97 @@ export const CLUES = {
       "A former All-Star out West",
     ],
   },
+  "Damian Lillard": {
+    easy: [
+      "'Dame Time' — a logo-range Oakland native and nine-time All-Star, back in Portland red and black after a Milwaukee stint and Achilles recovery",
+      "A Northwest Division point guard famous for series-clinching threes and a third career Three-Point Contest title won while injured",
+      "Weber State's greatest export, a Blazers franchise icon who returned home after the Bucks waived him following an Achilles tear",
+      "A deadeye scoring point guard nicknamed Dame D.O.L.L.A., preparing for a comeback season in Portland alongside Ja Morant",
+      "A Western Conference lead guard whose deep range and late-game heroics defined a generation of Blazers basketball",
+    ],
+    medium: [
+      "A nine-time All-Star point guard back with the Trail Blazers",
+      "A Northwest Division scoring guard recovering from Achilles surgery",
+      "An Oakland product and Weber State legend now in Portland again",
+      "A former Bucks star whose logo threes are still must-see",
+      "A high-volume scoring point guard out West with multiple All-Star nods",
+    ],
+    hard: [
+      "A scoring point guard in the Western Conference",
+      "A Northwest Division lead guard",
+      "A former All-Star recovering from a major leg injury",
+      "A deep-shooting franchise guard who changed teams",
+      "A high-usage point guard out West",
+    ],
+    impossible: [
+      "A guard in the Western Conference",
+      "A former All-Star",
+      "A scoring point guard",
+      "A Northwest Division backcourt player",
+      "A veteran lead guard out West",
+    ],
+  },
+
+  "Kyrie Irving": {
+    easy: [
+      "A handle wizard and nine-time All-Star, a 2016 champion with Cleveland, now healthy again in Dallas blue and white after an ACL year off",
+      "A Southwest Division scoring guard out of Duke, famous for ankle-breaking crossovers and the Finals-winning three in Game 7",
+      "An Australian-born, New Jersey-raised maestro whose isolation artistry returns to the Mavericks for 2026-27",
+      "A lefty bucket-getter who won a title with LeBron, bounced through Boston and Brooklyn, and is pairing with Cooper Flagg in Dallas",
+      "A Western Conference guard whose tight dribble package and clutch shot-making make him one of the purest scorers alive",
+    ],
+    medium: [
+      "A nine-time All-Star scoring guard on the Mavericks",
+      "A Southwest Division lead guard returning from ACL surgery",
+      "A Duke product and 2016 champion now in Dallas",
+      "A lefty isolation scorer out West with elite handles",
+      "A former Cavaliers, Celtics, and Nets star on the Mavericks",
+    ],
+    hard: [
+      "A scoring guard in the Western Conference",
+      "A Southwest Division lead guard",
+      "A former All-Star recovering from knee surgery",
+      "A lefty ball-handler with championship pedigree",
+      "A high-skill isolation scorer out West",
+    ],
+    impossible: [
+      "A guard in the Western Conference",
+      "A former All-Star",
+      "A scoring point guard",
+      "A Southwest Division backcourt player",
+      "A veteran scorer out West",
+    ],
+  },
+
+  "Tyrese Haliburton": {
+    easy: [
+      "A long, laser-passing Pacers point guard out of Iowa State, returning after tearing his Achilles in Game 7 of the 2025 Finals",
+      "A navy-and-gold Central Division floor general famous for full-court dimes and a near-championship run in Indiana",
+      "An All-Star playmaker whose no-look vision led the Pacers to the Finals before a devastating Achilles injury against OKC",
+      "A leap-year birthday point guard, recently married, rehabbing back into Indiana's starting lineup for 2026-27",
+      "An Eastern Conference lead guard whose pace, spacing, and elite assist totals made Indiana a Finals threat",
+    ],
+    medium: [
+      "An All-Star point guard returning to the Pacers after Achilles surgery",
+      "A Central Division floor general out of Iowa State",
+      "A high-assist lead guard who reached the NBA Finals",
+      "A navy-and-gold playmaker recovering from a major leg injury",
+      "An Eastern Conference pass-first star on Indiana",
+    ],
+    hard: [
+      "A playmaking point guard in the Eastern Conference",
+      "A Central Division lead guard",
+      "A former All-Star recovering from Achilles surgery",
+      "A high-assist floor general out East",
+      "A young franchise guard who reached the Finals",
+    ],
+    impossible: [
+      "A guard in the Eastern Conference",
+      "A former All-Star",
+      "A scoring and passing point guard",
+      "A Central Division backcourt player",
+      "A lead guard out East",
+    ],
+  },
+
 };

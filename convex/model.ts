@@ -147,13 +147,26 @@ export async function createRound(
   // 3. Cumulative obscurity pools: harder difficulties expand the pool while
   //    still including every easier (more popular) player.
   //    easy <=1, medium <=2, hard <=3, impossible <=4.
-  const maxTier = OBSCURITY_TIER[resolvedObscurity];
-  const atTiers = inCategories.filter((p) => p.popularityTier <= maxTier);
-  if (atTiers.length === 0) {
+  //    Never repeat a player in this room until every eligible player (widening
+  //    tiers if needed) has been used at least once; only then allow repeats.
+  const startTier = OBSCURITY_TIER[resolvedObscurity];
+  let pool: Doc<"nbaPlayers">[] = [];
+  for (let maxTier = startTier; maxTier <= 4; maxTier++) {
+    const atTiers = inCategories.filter((p) => p.popularityTier <= maxTier);
+    if (atTiers.length === 0) continue;
+    const fresh = atTiers.filter((p) => !usedPlayerIds.has(p._id));
+    if (fresh.length > 0) {
+      pool = fresh;
+      break;
+    }
+    if (maxTier === 4) {
+      // Entire category pool exhausted — only now allow repeats.
+      pool = atTiers;
+    }
+  }
+  if (pool.length === 0) {
     throw new ConvexError("No players available for these settings.");
   }
-  const freshPlayers = atTiers.filter((p) => !usedPlayerIds.has(p._id));
-  const pool = freshPlayers.length > 0 ? freshPlayers : atTiers;
   const nbaPlayer = pickUniform(pool);
 
   // Clue at resolved difficulty, else nearest difficulty preferring easier.
